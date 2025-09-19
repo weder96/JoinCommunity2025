@@ -25,7 +25,7 @@ def lambda_handler(event, context):
         },
         'retrieveAndGenerateConfiguration': {
             'knowledgeBaseConfiguration': {
-                'knowledgeBaseId': 'MC6K0RI4A1',
+                'knowledgeBaseId': 'S62BWLZ0AD',
                 'modelArn': 'arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-3-sonnet-20240229-v1:0'
             },
             'type': 'KNOWLEDGE_BASE'

@@ -11,7 +11,7 @@ public class InfrastructureApp {
                 .account("710304818543")
                 .region("us-east-1")
                 .build()).build();
-        new InfrastructureStack(app, "dev", stackProps);
+        new InfrastructureStack(app, "uat", stackProps);
         app.synth();
     }
 }
